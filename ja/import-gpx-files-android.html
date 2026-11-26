@@ -26,7 +26,7 @@
   <link rel="stylesheet" href="../styles.css">
   <link rel="icon" type="image/png" href="../assets/icon.png">
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"HowTo","name":"AndroidでGPXファイルをインポートする方法","description":"GPS LoggerでGPXトラックやZIPバックアップを一括インポート。大規模なフラット構成・フォルダ構成のコレクションにも対応します。","step":[{"@type":"HowToStep","name":"GPS Loggerをインストール","text":"Google PlayからGPS Logger: Private Trackerをインストールします。"},{"@type":"HowToStep","name":"GPXインポートを開く","text":"GPS Loggerで設定 → Google TimelineまたはGPXをインポートを開き、.gpxファイルまたはZIPバックアップを選んでインポートを開始します。"},{"@type":"HowToStep","name":"ファイルまたはZIPを選ぶ","text":"複数の.gpxファイルまたはZIPバックアップを選びます。"},{"@type":"HowToStep","name":"コレクションを読み込む","text":"インポートを開始します。セグメントは別々の記録になり、重複は除外されます。"}],"tool":[{"@type":"HowToTool","name":"Android phone"},{"@type":"HowToTool","name":"GPS Logger: Private Tracker"}]}
+  {"@context":"https://schema.org","@type":"HowTo","name":"AndroidでGPXファイルをインポートする方法","description":"GPS LoggerでGPXトラックやZIPバックアップを一括インポート。大規模なフラット構成・フォルダ構成のコレクションにも対応します。","step":[{"@type":"HowToStep","name":"GPS Loggerをインストール","text":"Google PlayからGPS Logger: Private Trackerをインストールします。"},{"@type":"HowToStep","name":"GPXインポートを開く","text":"GPS Loggerのホーム画面でインポートとバックアップ → GPXファイルをタップし、.gpxファイル、ZIP、またはフォルダを選んでインポートを開始します。"},{"@type":"HowToStep","name":"ファイルまたはZIPを選ぶ","text":"複数の.gpxファイルまたはZIPバックアップを選びます。"},{"@type":"HowToStep","name":"コレクションを読み込む","text":"インポートを開始します。セグメントは別々の記録になり、重複は除外されます。"}],"tool":[{"@type":"HowToTool","name":"Android phone"},{"@type":"HowToTool","name":"GPS Logger: Private Tracker"}]}
   </script>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Androidで複数のGPXファイルを一度にインポートできますか？","acceptedAnswer":{"@type":"Answer","text":"はい。GPS Loggerでは複数の.gpxファイルをまとめて選択するか、数百個のGPXファイルを含むZIPを1つ選んでインポートできます。各トラックは別々の移動記録として履歴に追加されます。"}},{"@type":"Question","name":"フォルダを含むZIPでもGPXをインポートできますか？","acceptedAnswer":{"@type":"Answer","text":"はい。GPXファイルがZIP直下にあっても、年・旅行・端末ごとのサブフォルダ内にあっても読み込めます。アーカイブ内のすべての.gpxファイルが検出されます。"}},{"@type":"Question","name":"同じバックアップを再インポートすると重複しますか？","acceptedAnswer":{"@type":"Answer","text":"いいえ。開始時刻で照合するため、同じバックアップを再度読み込んでも、履歴にあるトラックは自動的にスキップされます。"}},{"@type":"Question","name":"GPXコレクションを取り込むとデータが囲い込まれますか？","acceptedAnswer":{"@type":"Answer","text":"いいえ。すべて端末内に保存され、いつでも標準GPXまたはKMLとして再エクスポートできます。履歴全体のGPX ZIPバックアップも作成できます。"}}]}
@@ -70,7 +70,7 @@
       <figure class="article-shot"><img src="../assets/ja/ss-atlas.webp" alt="GPS Logger lifetime atlas map on Android showing many imported GPX routes at once" loading="lazy"><figcaption>インポートしたルートは一覧だけでなく、アトラス、カレンダー、訪問場所にも表示されます。</figcaption></figure>
 
       <h2>かんたんな手順</h2>
-      <p>GPS Loggerで<strong>設定 → Google TimelineまたはGPXをインポート</strong>を開き、<code>.gpx</code>ファイルまたはZIPバックアップを選んでインポートを開始します。</p>
+      <p>GPS Loggerのホーム画面で<strong>インポートとバックアップ → GPXファイル</strong>をタップします。<strong>ファイルを選ぶ</strong>で<code>.gpx</code>ファイルやそのZIPを選ぶか、<strong>フォルダをインポート</strong>をタップしてから、インポートを開始します。ファイルマネージャーやメールにあるGPXファイルをGPS Loggerで直接開くこともできます。インポートボタンをタップするまで取り込みは始まりません。</p>
 
       <h2>1. GPS Loggerをインストール</h2>
       <p>Google Playから<a data-play href="https://play.google.com/store/apps/details?id=com.northforceapps.gpslogger&amp;referrer=utm_source%3Dgpslogger_site%26utm_medium%3Dorganic%26utm_campaign%3Dsite_import_gpx_files_android">GPS Logger: Private Tracker</a>をインストールします。アカウント不要で、すべて端末内で処理・保存されます。</p>
@@ -86,7 +86,7 @@
       <p>ファイルまたはZIPを、内部ストレージ、ダウンロード、Google DriveなどAndroidから開ける場所に保存します。</p>
 
       <h2>3. GPXインポート画面を開く</h2>
-      <p>GPS Loggerで<strong>設定 → Google TimelineまたはGPXをインポート</strong>を開き、<code>.gpx</code>ファイルまたはZIPバックアップを選んでインポートを開始します。</p>
+      <p>GPS Loggerのホーム画面で<strong>インポートとバックアップ → GPXファイル</strong>をタップします。<strong>ファイルを選ぶ</strong>で<code>.gpx</code>ファイルやそのZIPを選ぶか、<strong>フォルダをインポート</strong>をタップしてから、インポートを開始します。ファイルマネージャーやメールにあるGPXファイルをGPS Loggerで直接開くこともできます。インポートボタンをタップするまで取り込みは始まりません。</p>
 
       <h2>4. ファイルまたはZIPを選ぶ</h2>
       <p><strong>ファイルを選択</strong>をタップし、次のいずれかを選びます:</p>
@@ -127,7 +127,7 @@
       <ul>
         <li><strong>重複防止。</strong> 開始時刻で照合するため、同じバックアップを再読み込みしても重複しません。</li>
         <li><strong>堅牢。</strong> ZIP内の一部が壊れていても、そのファイルだけをスキップして残りを読み込みます。</li>
-        <li><strong>任意の最適化。</strong> 非常に密なトラックを簡略化して容量を節約できます。すべての点を残す場合はオフにします。</li>
+        <li><strong>標準で容量を節約。</strong> 非常に詳細なトラックは約5,000ポイントに間引かれます。すべての点を残すには、インポート前に<strong>詳細設定</strong>を開き、<strong>すべてのポイントを保持</strong>をオンにします。</li>
       </ul>
 
       <h2>7. インポート結果を確認</h2>

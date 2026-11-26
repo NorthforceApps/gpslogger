@@ -26,7 +26,7 @@
   <link rel="stylesheet" href="../styles.css">
   <link rel="icon" type="image/png" href="../assets/icon.png">
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"HowTo","name":"Como importar arquivos GPX no Android","description":"Importe em massa trajetos GPX ou um backup ZIP no GPS Logger para Android, inclusive coleções grandes, planas ou estruturadas.","step":[{"@type":"HowToStep","name":"Instalar o GPS Logger","text":"Instale GPS Logger: Private Tracker pelo Google Play."},{"@type":"HowToStep","name":"Abrir a importação GPX","text":"Abra o GPS Logger → Configurações → Importar Google Timeline ou GPX. Selecione seus arquivos .gpx ou um backup ZIP e inicie a importação."},{"@type":"HowToStep","name":"Escolher arquivos ou ZIP","text":"Selecione vários arquivos .gpx ou um backup ZIP."},{"@type":"HowToStep","name":"Importar a coleção","text":"Inicie a importação. Os segmentos viram jornadas e os duplicados são ignorados."}],"tool":[{"@type":"HowToTool","name":"Android phone"},{"@type":"HowToTool","name":"GPS Logger: Private Tracker"}]}
+  {"@context":"https://schema.org","@type":"HowTo","name":"Como importar arquivos GPX no Android","description":"Importe em massa trajetos GPX ou um backup ZIP no GPS Logger para Android, inclusive coleções grandes, planas ou estruturadas.","step":[{"@type":"HowToStep","name":"Instalar o GPS Logger","text":"Instale GPS Logger: Private Tracker pelo Google Play."},{"@type":"HowToStep","name":"Abrir a importação GPX","text":"Na tela inicial do GPS Logger, toque em Importar e backup → Arquivos GPX. Escolha seus arquivos .gpx, um ZIP ou uma pasta e inicie a importação."},{"@type":"HowToStep","name":"Escolher arquivos ou ZIP","text":"Selecione vários arquivos .gpx ou um backup ZIP."},{"@type":"HowToStep","name":"Importar a coleção","text":"Inicie a importação. Os segmentos viram jornadas e os duplicados são ignorados."}],"tool":[{"@type":"HowToTool","name":"Android phone"},{"@type":"HowToTool","name":"GPS Logger: Private Tracker"}]}
   </script>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Posso importar vários arquivos GPX de uma vez no Android?","acceptedAnswer":{"@type":"Answer","text":"Sim. O GPS Logger permite selecionar vários arquivos .gpx de uma só vez ou importar um único ZIP com centenas de arquivos GPX. Cada trajeto é adicionado ao histórico como uma jornada separada."}},{"@type":"Question","name":"A importação GPX funciona com um ZIP contendo pastas?","acceptedAnswer":{"@type":"Answer","text":"Sim. O backup ZIP é importado tanto se os arquivos GPX estiverem na raiz quanto organizados em subpastas por ano, viagem ou dispositivo. Cada entrada .gpx do arquivo é encontrada e importada."}},{"@type":"Question","name":"Reimportar um backup cria trajetos duplicados?","acceptedAnswer":{"@type":"Answer","text":"Não. Os trajetos são comparados pelo horário de início, então importar o mesmo backup novamente ignora tudo que já estiver no histórico."}},{"@type":"Question","name":"Existe aprisionamento depois de importar minha coleção GPX?","acceptedAnswer":{"@type":"Answer","text":"Não. Tudo permanece no seu dispositivo e você pode exportar qualquer trajeto novamente em GPX ou KML padrão a qualquer momento, inclusive como backup ZIP de todo o histórico."}}]}
@@ -70,7 +70,7 @@
       <figure class="article-shot"><img src="../assets/pt/ss-atlas.webp" alt="GPS Logger lifetime atlas map on Android showing many imported GPX routes at once" loading="lazy"><figcaption>As rotas importadas entram no seu atlas, calendário e lugares, não apenas em uma lista de arquivos.</figcaption></figure>
 
       <h2>Resposta rápida</h2>
-      <p>Abra o GPS Logger → <strong>Configurações → Importar Google Timeline ou GPX</strong>. Selecione seus arquivos <code>.gpx</code> ou um backup ZIP e inicie a importação.</p>
+      <p>Na tela inicial do GPS Logger, toque em <strong>Importar e backup → Arquivos GPX</strong>. Toque em <strong>Escolher arquivos</strong> e selecione seus arquivos <code>.gpx</code> ou um ZIP com eles — ou toque em <strong>Importar uma pasta</strong> — e inicie a importação. Você também pode abrir um GPX direto com o GPS Logger a partir de um gerenciador de arquivos ou de um e-mail; nada é importado até você tocar em Importar.</p>
 
       <h2>1. Instale o GPS Logger</h2>
       <p>Instale <a data-play href="https://play.google.com/store/apps/details?id=com.northforceapps.gpslogger&amp;referrer=utm_source%3Dgpslogger_site%26utm_medium%3Dorganic%26utm_campaign%3Dsite_import_gpx_files_android">GPS Logger: Private Tracker</a> no Google Play. Não é preciso conta; tudo é processado e salvo no celular.</p>
@@ -86,7 +86,7 @@
       <p>Coloque os arquivos ou o ZIP em um local acessível pelo Android: armazenamento interno, Downloads, Google Drive ou outro provedor exibido no seletor.</p>
 
       <h2>3. Abra a tela de importação GPX</h2>
-      <p>Abra o GPS Logger → <strong>Configurações → Importar Google Timeline ou GPX</strong>. Selecione seus arquivos <code>.gpx</code> ou um backup ZIP e inicie a importação.</p>
+      <p>Na tela inicial do GPS Logger, toque em <strong>Importar e backup → Arquivos GPX</strong>. Toque em <strong>Escolher arquivos</strong> e selecione seus arquivos <code>.gpx</code> ou um ZIP com eles — ou toque em <strong>Importar uma pasta</strong> — e inicie a importação. Você também pode abrir um GPX direto com o GPS Logger a partir de um gerenciador de arquivos ou de um e-mail; nada é importado até você tocar em Importar.</p>
 
       <h2>4. Escolha arquivos ou um backup ZIP</h2>
       <p>Toque em <strong>Escolher arquivos</strong>. Você pode:</p>
@@ -127,7 +127,7 @@
       <ul>
         <li><strong>Sem duplicatas.</strong> Os trajetos são comparados pelo horário de início, então reimportar nunca cria cópias.</li>
         <li><strong>Resiliente.</strong> Se um arquivo do ZIP estiver corrompido, ele é informado e ignorado; o restante continua sendo importado.</li>
-        <li><strong>Otimização opcional.</strong> Trajetos muito densos podem ser simplificados para economizar espaço. Desative para manter todos os pontos.</li>
+        <li><strong>Economia de espaço por padrão.</strong> Trajetos muito detalhados são reduzidos a cerca de 5.000 pontos. Para manter todos, abra <strong>Avançado</strong> e ative <strong>Manter todos os pontos</strong> antes de importar.</li>
       </ul>
 
       <h2>7. Confira seu atlas importado</h2>

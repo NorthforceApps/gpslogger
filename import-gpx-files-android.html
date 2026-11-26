@@ -26,7 +26,7 @@
   <link rel="stylesheet" href="styles.css">
   <link rel="icon" type="image/png" href="assets/icon.png">
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"HowTo","name":"How to open a GPX file on Android","description":"Bulk-import GPX tracks or a ZIP backup into GPS Logger on Android, including large flat or structured collections.","step":[{"@type":"HowToStep","name":"Install GPS Logger","text":"Install GPS Logger: Private Tracker from Google Play."},{"@type":"HowToStep","name":"Open the GPX import screen","text":"Open GPS Logger → Settings → Import Google Timeline or GPX. Tap Choose files, select your .gpx files or a ZIP backup, then tap Import."},{"@type":"HowToStep","name":"Choose files or a ZIP","text":"Pick one or more .gpx files, or a single ZIP backup that holds your whole collection."},{"@type":"HowToStep","name":"Import the collection","text":"Start the import. Every GPX inside the ZIP is read, each track segment becomes one journey, and duplicates are skipped automatically."},{"@type":"HowToStep","name":"Review and export","text":"Imported routes join your history, calendar and atlas. Export any track back to GPX or KML at any time — no lock-in."}],"tool":[{"@type":"HowToTool","name":"Android phone"},{"@type":"HowToTool","name":"GPS Logger: Private Tracker"}]}
+  {"@context":"https://schema.org","@type":"HowTo","name":"How to open a GPX file on Android","description":"Bulk-import GPX tracks or a ZIP backup into GPS Logger on Android, including large flat or structured collections.","step":[{"@type":"HowToStep","name":"Install GPS Logger","text":"Install GPS Logger: Private Tracker from Google Play."},{"@type":"HowToStep","name":"Open the GPX import screen","text":"On GPS Logger's Home screen, tap Import & backup, then GPX files."},{"@type":"HowToStep","name":"Choose files or a ZIP","text":"Tap Choose files and pick one or more .gpx files or a ZIP of them, or tap Import a folder to add a whole folder."},{"@type":"HowToStep","name":"Import the collection","text":"Tap the Import button. Every GPX inside the ZIP is read, each track segment becomes one journey, and duplicates are skipped automatically."},{"@type":"HowToStep","name":"Review and export","text":"Imported routes join your history, calendar and atlas. Export any track back to GPX or KML at any time — no lock-in."}],"tool":[{"@type":"HowToTool","name":"Android phone"},{"@type":"HowToTool","name":"GPS Logger: Private Tracker"}]}
   </script>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can I import multiple GPX files at once on Android?","acceptedAnswer":{"@type":"Answer","text":"Yes. GPS Logger lets you select many .gpx files in one go, or import a single ZIP archive containing hundreds of GPX files. Each track is added to your history as a separate journey."}},{"@type":"Question","name":"Does GPX import work with a ZIP of folders?","acceptedAnswer":{"@type":"Answer","text":"Yes. A ZIP backup imports whether the GPX files sit flat at the top level or are organised into subfolders by year, trip or device. Every .gpx entry inside the archive is found and imported."}},{"@type":"Question","name":"Will re-importing a backup create duplicate tracks?","acceptedAnswer":{"@type":"Answer","text":"No. Tracks are matched by start time, so importing the same backup twice skips anything already in your history. You can safely re-run an import after adding new files."}},{"@type":"Question","name":"Is there any lock-in after I import my GPX collection?","acceptedAnswer":{"@type":"Answer","text":"No. Everything stays on your device and you can export any track back to standard GPX or KML at any time, including an all-history GPX ZIP backup."}}]}
@@ -69,7 +69,7 @@
       <figure class="article-shot"><img src="assets/ss-atlas.webp" alt="GPS Logger lifetime atlas map on Android showing many imported GPX routes at once" loading="lazy"><figcaption>Imported routes join your lifetime atlas, calendar and places — not just a flat file list.</figcaption></figure>
 
       <h2>Quick answer</h2>
-      <p>Open GPS Logger → <strong>Settings → Import Google Timeline or GPX</strong>. Tap <strong>Choose files</strong>, select your <code>.gpx</code> files or a ZIP backup, then tap <strong>Import</strong>.</p>
+      <p>On GPS Logger's Home screen, tap <strong>Import &amp; backup → GPX files</strong>. Tap <strong>Choose files</strong>, select your <code>.gpx</code> files or a ZIP of them, then tap <strong>Import</strong>. Already have the file in a file manager or an email? Tap it and choose <strong>GPS Logger</strong> — the right screen opens with the file ready, and nothing is imported until you tap Import.</p>
 
       <h2>1. Install GPS Logger</h2>
       <p>Install <a data-play href="https://play.google.com/store/apps/details?id=com.northforceapps.gpslogger&amp;referrer=utm_source%3Dgpslogger_site%26utm_medium%3Dorganic%26utm_campaign%3Dsite_import_gpx_files_android">GPS Logger: Private Tracker</a> from Google Play. No account or sign-in is needed to import or view your tracks — everything is processed and stored on your phone.</p>
@@ -85,13 +85,15 @@
       <p>Drop the files (or the ZIP) somewhere Android can reach — internal storage, Downloads, Google Drive or any cloud provider that shows up in the file picker.</p>
 
       <h2>3. Open the GPX import screen</h2>
-      <p>Open GPS Logger → <strong>Settings → Import Google Timeline or GPX</strong>. Tap <strong>Choose files</strong>, select your <code>.gpx</code> files or a ZIP backup, then tap <strong>Import</strong>.</p>
+      <p>On the Home screen, tap the <strong>Import &amp; backup</strong> tile. It holds three screens: <strong>Google Timeline</strong>, <strong>GPX files</strong> and <strong>Backup &amp; restore</strong>. Tap <strong>GPX files</strong>.</p>
+      <p>A GPX file can also come to you: tap one in a file manager or an email and open it with GPS Logger, or share GPX files to the app from another app. The GPX files screen opens with them listed, and waits for you to tap Import.</p>
 
       <h2>4. Pick files or a ZIP backup</h2>
-      <p>Tap <strong>Choose files</strong>. From here you can either:</p>
+      <p>From the GPX files screen you can:</p>
       <ul>
-        <li><strong>Select multiple <code>.gpx</code> files</strong> at once — long-press, then tap to add each one.</li>
-        <li><strong>Select a single ZIP archive</strong> — every <code>.gpx</code> inside is imported automatically.</li>
+        <li><strong>Tap Choose files and select several <code>.gpx</code> files</strong> at once — long-press, then tap to add each one.</li>
+        <li><strong>Tap Choose files and select a ZIP archive</strong> — every <code>.gpx</code> inside is imported.</li>
+        <li><strong>Tap Import a folder</strong> — every GPX file in that folder is listed for import.</li>
       </ul>
 
       <aside class="inline-app-card">
@@ -122,11 +124,11 @@
       <p>So if your tracks live in a tidy folder tree on a computer, just compress the top folder into a single <code>.zip</code>, copy it to your phone, and import that one file. No need to flatten or rename anything first.</p>
 
       <h2>6. Start the import</h2>
-      <p>Tap <strong>Import</strong>. A progress bar counts files and tracks as they are added. A few things happen automatically as it runs:</p>
+      <p>Tap <strong>Import</strong> (the button counts the files you picked). A progress bar counts files and tracks as they are added. A few things happen automatically as it runs:</p>
       <ul>
         <li><strong>Duplicate-safe.</strong> Tracks are matched by start time, so re-importing the same backup — or running an import again after adding new files — never creates duplicates.</li>
         <li><strong>Resilient.</strong> If one file inside a ZIP is corrupted, it's reported and skipped — the rest of the archive still imports.</li>
-        <li><strong>Optional optimize.</strong> Extremely dense tracks can be simplified to save space; leave it on for big libraries, or switch it off to keep every point.</li>
+        <li><strong>Space-saving by default.</strong> Very detailed tracks are reduced to about 5,000 points. To keep every point, open <strong>Advanced</strong> and switch on <strong>Keep every point</strong> before importing.</li>
       </ul>
 
       <h2>7. Review your imported atlas</h2>
